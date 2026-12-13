@@ -6,7 +6,9 @@
     "enabled": true
   },
   "assets": {
-    "directory": "."
+    // Only files in public/ are deployed; repo files (docs, config, IDE) stay private.
+    "directory": "./public",
+    "not_found_handling": "404-page"
   },
   "compatibility_flags": [
     "nodejs_compat"
