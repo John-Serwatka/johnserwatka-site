@@ -11,3 +11,12 @@ dist
 !.dev.vars.example
 .env*
 !.env.example
+
+# Local sync client and IDE files (never commit or deploy)
+.nextcloudsync.log
+.owncloudsync.log
+.sync_*.db*
+._sync_*.db*
+.idea/
+*.iml
+.vscode/
