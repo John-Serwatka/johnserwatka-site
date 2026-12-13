@@ -333,7 +333,7 @@ p {
 .card-grid,
 .capability-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.5rem;
 }
 .project-card {
@@ -471,7 +471,8 @@ p {
 .project-details[open] summary {
   margin-bottom: 0.5rem;
 }
-.project-details p + p {
+.project-details p + p,
+.experience p + p {
   margin-top: 0.75rem;
 }
 .capability {
@@ -486,6 +487,14 @@ p {
 }
 .capability h3 {
   margin-bottom: 0.75rem;
+}
+.capability .text-link {
+  display: inline-block;
+  margin-top: 0.9rem;
+}
+/* Highlights the card a role-specific resume link points to (/#it-support etc.). */
+.capability:target {
+  border-top-color: var(--gold);
 }
 .experience {
   padding-block: 1.5rem;
@@ -823,6 +832,10 @@ code {
   }
   .hero-actions {
     gap: 0.75rem;
+  }
+  .capability-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
   }
   .case-layout {
     grid-template-columns: 12rem minmax(0, 1fr);
